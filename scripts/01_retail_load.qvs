@@ -1,0 +1,2 @@
+LOAD *
+FROM [data/retail_sample.csv] (delimited (','));
